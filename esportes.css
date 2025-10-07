@@ -1,0 +1,61 @@
+.logo1{
+background-color: white;
+text-align: center;
+height: 100px;
+width:auto;
+}
+.logo{
+margin: auto;
+width: 200px;
+height: auto;
+background-color: white;
+text-align: center;
+}
+body {
+font-family: Arial, sans-serif;
+background-color: #f0f0f0;
+margin: 0;
+padding: 0;
+}
+
+.menu {
+background-color: #b1b1b1;
+text-align: center;
+padding: 15px;
+color: white;
+}
+
+.menu a {
+color: white;
+padding: 10px 20px;
+margin: 0 15px;
+border-radius: 5px;
+font-size: 16px;
+}
+
+table {
+width: 80%;
+margin: 20px auto;
+border-collapse: collapse;
+}
+
+th, td {
+padding: 10px;
+text-align: center;
+border: 1px solid #ddd;
+}
+
+td:hover {
+background-color: #f4f4f4;
+cursor: pointer;
+}
+
+td.nome {
+background-color: #c9c9c9;
+font-weight: bold;
+}
+
+th {
+background-color: #333;
+color: white;
+}
